@@ -5,7 +5,7 @@ This engine implements part of the UCI protocol with several additions.
 - `go searchmoves`
 - `go ponder`
 - `go mate`
-- `stop`
+- `stop` (currently the engine runs on the same thread with the UCI client)
 - `ponderhit`
 
 # Additional commands

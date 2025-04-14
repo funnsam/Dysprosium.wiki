@@ -1,12 +1,17 @@
 This engine implements part of the UCI protocol with several additions.
 
 # Unimplemented commands
-- `register`
-- `go searchmoves`
-- `go ponder`
-- `go mate`
-- `stop` (currently the engine runs on the same thread with the UCI client)
-- `ponderhit`
+## `register`
+This engine is free.
+
+## `go ponder`, `ponderhit`
+Pondering is not supported.
+
+## `go searchmoves`
+## `go mate`
+
+## `stop`
+Currently, the engine runs on the same thread with the UCI client.
 
 # Additional commands
 ## `d`
